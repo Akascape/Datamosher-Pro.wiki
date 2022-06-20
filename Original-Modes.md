@@ -2,6 +2,7 @@ Here comes the real oldschool modes, lets discuss the main modes one by one:
 
 ## Classic
 This mode is the classic i-frame removal effect. It only work properly with transition videos. Just select the range and do the mosh with p-frame=1.
+
 [![Click to watch!](https://img.youtube.com/vi/hYFEwL8Do_U/0.jpg)](https://youtu.be/hYFEwL8Do_U)
 
 If you change the p-frame to a larger value like 20 then you will get a gliding effect like this:
