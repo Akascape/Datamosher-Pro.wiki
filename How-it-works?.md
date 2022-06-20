@@ -14,7 +14,4 @@ We got a corrupted file after second step, but why we need another converting st
 Its because the file that we got is very unstable. Most of the time it will not work and play normally. Neither you can import that in video editors.
 So we need an usable file so the corrupted file is converted to a viewable form where it fixes lots of frames and stuff.
 
-### What is used to convert?
-FFmpeg is used internally while conversion. It is itself an independent program used for many purposes. 
 Datamosher pro uses ffmpeg to convert videos and fix corrupted the corrupted files back to stable version.
-So if you don't know anything about ffmpeg then I will recomend you to check the next page.
