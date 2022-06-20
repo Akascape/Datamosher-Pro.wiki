@@ -20,7 +20,7 @@ background that occurs in the previous partial frames is not encoded, because no
 background is only encoded in the full frames. Partial frames improve video compression rates by reducing the size of the video.  
 
 ### P-frames:
-A P‑frame ('Predicted picture') holds only the changes in the image from the previous frame. For example, in a scene where a car moves across a stationary background, only the car's movements need to be encoded. The encoder does not need to store the unchanging background pixels in the P‑frame, thus saving space. P‑frames are also known as delta‑frames.
+A P‑frame ('Predicted picture') holds only the changes in the image from the previous frame. It allows macroblocks to be compressed using temporal prediction in addition to spatial prediction. For motion estimation, P-frames use frames that have been previously encoded.
 
 ### B-frames:
 A B‑frame ('Bi-predictive picture') saves even more space by using differences between the current frame and both the preceding and following frames to specify its content.
