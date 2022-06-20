@@ -14,7 +14,7 @@ If n-frame is not used (N=1) then it will just do the normal mosh
 
 ## Pulse (Experimental):
 
-This mode is modified version of bloom that continuously does the duplication effect for each frame n times. Not recommended to put large values. It creates a very long and slow 
+This mode is modified version of bloom that continuously does the duplication effect for each frame n times. Do not to put large values here. It creates a very long and slow video.
 
 ## Void:
 
