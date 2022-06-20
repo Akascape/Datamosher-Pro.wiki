@@ -9,6 +9,6 @@
 - After purchasing you will get two files to download. 
 One is installer which will setup datamosher-pro like all normal software installation. Just download that and run the (Datamosher Pro.exe) setup file.
 
-- You can also have a portable version from there which is a direct executable, but that version may be slow at startup(opening) as all the files are packed in one executable only. Only proceed if you are facing problem with the installer.
+- You can also have a portable version from there which is a direct executable, but that version may be slow at startup(opening) as all the files are packed in one executable only. Proceed to this if you are facing problem with the installer.
 
 That's all for installation, not a big deal.
