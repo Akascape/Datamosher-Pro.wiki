@@ -12,7 +12,7 @@ People generally use avidemux, a video editor to datamosh though it is not meant
 ## Terminology
 Before proceeding, it is recommended to have some basic idea of some terms of a video file
 
-### i-frame: 
+### I-frames: 
 The I-frame interval configures the number of partial frames (P-Frames) that occur between full frames (I-Frames) in the video stream.
 For example, in a scene where a
 door opens and a person walks through, only the movements of the door and the person are stored by the video encoder. The stationary
