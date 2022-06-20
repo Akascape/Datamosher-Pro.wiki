@@ -24,3 +24,6 @@ The kill frame size depends on the normal mosh.
 [Normal mosh example](https://youtube.com/shorts/EppD9SCVPQM?feature=share)
 
 Other effects like invert, random, overlap and jiggle are preset type modes, slightly vary from each other.
+Note:
+Always turn the keep first frame on if the video is short, or reduce the kill frame size.
+Other conversion options like use imageio can also be used if you want the frame sequence method to convert the videos. (Will take very long to mosh)
