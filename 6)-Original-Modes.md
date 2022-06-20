@@ -28,6 +28,7 @@ Check this to know about more duplication effects:
 
 ## Sort
 This modes sorts the frames randomly and applies the classic mosh in a very rapid movement
+
 [Sort Example](https://user-images.githubusercontent.com/89206401/174611148-3944a21d-9d40-4487-afb6-f65d970a821b.mp4)
 
 Other modes like shake and echo are similar type of effects.
