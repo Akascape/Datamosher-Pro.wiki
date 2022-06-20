@@ -1,11 +1,11 @@
-For the Python Version:
+## For the Python Version:
 - Install [python](https://www.python.org/) (3.10+ recommended)
 - Download the python version and extract the zip file
 - Open the folder and run "Datamosher Pro.py" file wither in IDLE mode or simply run it.
 - A message will pop up for modules, click on yes and all the modules will get downloaded automatically
 - Then the program is ready to use.
 
-For Windows version:
+## For Windows version:
 - After purchasing you will get two files to download. 
 One is installer which will setup datamosher-pro like all normal software installation. Just download that and run the (Datamosher Pro.exe) setup file.
 
