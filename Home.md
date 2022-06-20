@@ -20,7 +20,6 @@ First of all lets discuss the two versions of datamosher pro:
 - Conversion settings
 - More fixed stuff
 - A video player for quick reference
-- Both installer/setup and portable exe version included like all windows applications
 - Can import custom scripts
 - And many more stuff...
 
