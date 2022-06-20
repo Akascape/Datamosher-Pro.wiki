@@ -59,7 +59,7 @@ This is useful if your results are getting a green portion around the video, lik
 
 Without Hardware Acceleration:
 
-[None HW]https://user-images.githubusercontent.com/89206401/174617850-d71ea7f8-190d-45e5-9efa-f6a0bba84571.mp4
+[None HW](https://user-images.githubusercontent.com/89206401/174617850-d71ea7f8-190d-45e5-9efa-f6a0bba84571.mp4)
 
 With Hardware Acceleration:
 
