@@ -45,3 +45,5 @@ ffmpeg code: -preset
 
 ### If you want to give other parameters then use the script mode option and enter your parameters in the entry widget.
 
+### Tip: press 'q' key in the command line whenever you want to quit the conversion process. It will then convert only to a few frames.
+### Don't close the application in the command line.
