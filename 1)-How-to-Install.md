@@ -6,6 +6,8 @@
 - Then the program is ready to use.
 
 ## For Windows version:
-- After purchasing you can download the direct executable. Just extract that and run datamosher-Pro.exe
+- After purchasing you can download the direct executable. Just extract that and run datamosher-Pro.exe 
+
+(Ignore if any windows smart screen message of "opening an exe" pops up, no need to worry as everything is packed only with pyinstaller) 
 
 That's all for installation, not a big deal.
