@@ -22,7 +22,7 @@ And P-value of 10 in a specific start frame will give you this:
 [Example 2](https://user-images.githubusercontent.com/89206401/174610327-b28be058-f58b-44a4-9c31-8b45fdc5f70d.mp4)
 
 ## Glide Mode
-This is similar but uniform p-frame duplication that stays for a few frames only.
+This is similar but uniform p-frame duplication that don't make the video longer.
 Check this to know about more duplication effects:
 [![Click to watch!](https://img.youtube.com/vi/fFhnV19fuzg/0.jpg)](https://youtu.be/fFhnV19fuzg)
 
