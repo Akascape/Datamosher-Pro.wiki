@@ -3,22 +3,21 @@ Here you will find a documentation/help for the new Datamosher-Pro.
 
 First of all lets discuss the two versions of datamosher pro:
 
-## The basic python version (FREE AND SOURCE CODE IS AVAILABLE)
+## The python version (FREE AND SOURCE CODE IS AVAILABLE)
 
-- You will get lots of effects for original datamosh modes and many other glitch effects (total 33 effects)
+- You will get lots of effects for original datamosh modes and many other glitch effects (total 32 effects)
 - Basic UI, but can do the work
 - Needs python to run
-- Need to install some extra modules
-- Have to setup some extra stuff (specially for mac python)
+- Need to download some extra modules and packages
 - Open source and free
 
 ## PAID version (Only available for windows)
 
-- A modern and clean UI with themes
-- All basic effects + more ffglitch effects (total 50+)
-- Conversion settings
-- More fixed stuff
+- A modern UI with themes and studio look
 - A video player for quick reference
-- Can import custom scripts
-- And many more stuff...
-
+- Save settings available
+- All basic effects + more ffglitch effects (total 50+)
+- All modes categorized
+- Conversion settings
+- More fixed stuff and earlier updates
+- And many more improved stuff...
