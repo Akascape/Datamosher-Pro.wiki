@@ -8,7 +8,7 @@ First of all lets discuss the two versions of datamosher pro:
 - You will get lots of effects for original datamosh modes and many other glitch effects (total 32 effects)
 - Basic UI, but can do the work
 - Needs python to run
-- Need to download some extra modules and packages
+- Have to download some extra modules and packages
 - Open source and free
 
 ## PAID version (Only available for windows)
