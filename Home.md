@@ -1,7 +1,7 @@
 # Welcome to the Datamosher-Pro wiki!
 Here you will find a documentation/help for the new Datamosher-Pro.
 
-First of all lets discuss the two versions of datamosher pro:
+First of all let's discuss the two versions of datamosher pro:
 
 ## The python version (FREE AND SOURCE CODE IS AVAILABLE)
 
