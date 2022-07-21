@@ -19,5 +19,5 @@ First of all let's discuss the two versions of datamosher pro:
 - All basic effects + more ffglitch effects (total 50+)
 - All modes categorized 
 - Conversion settings
-- More polished widgets with earlier updates
-- And many more improved stuff...
+- More polished widgets
+- And many more improved stuff with earlier updates
