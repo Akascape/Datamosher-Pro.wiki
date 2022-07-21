@@ -17,7 +17,7 @@ First of all lets discuss the two versions of datamosher pro:
 - A video player for quick reference
 - Save settings available
 - All basic effects + more ffglitch effects (total 50+)
-- All modes categorized
+- All modes categorized 
 - Conversion settings
-- More fixed stuff and earlier updates
+- More polished widgets with earlier updates
 - And many more improved stuff...
