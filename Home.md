@@ -16,7 +16,7 @@ First of all let's discuss the two versions of datamosher pro:
 - A modern UI with themes and studio look
 - A video player for quick reference
 - Save settings available
-- All basic effects + more ffglitch effects (total 50+)
+- All basic effects + more ffglitch effects (50+)
 - All modes categorized 
 - Conversion settings
 - More polished widgets
