@@ -19,4 +19,5 @@ First of all, let's discuss the two available versions of datamosher pro:
 - All basic effects + more ffglitch effects (50+)
 - All modes organized
 - Conversion settings
+- Inbuilt video editor
 - other improved functions with earlier updates
