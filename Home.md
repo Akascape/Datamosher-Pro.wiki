@@ -23,4 +23,6 @@ First of all, let's discuss the two different versions of this project:
 - Drag&Drop File feature
 - Inbuilt video editor
 - Faster workflow options
-- other improved functions with earlier updates
+- other improved functions
+
+AND EARLIER UPDATES, you can view all the improvement done in the past months: https://akascape.gumroad.com/posts
