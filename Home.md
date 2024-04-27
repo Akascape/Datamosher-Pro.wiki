@@ -1,5 +1,5 @@
 # Welcome to the Datamosher-Pro wiki!
-Here you will find a **documentation/help** for the new Datamosher-Pro.
+Here you will find **documentation/help** for the new Datamosher-Pro.
 
 First of all, let's discuss the two different versions of this project:
 
