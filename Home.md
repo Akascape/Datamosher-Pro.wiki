@@ -5,7 +5,7 @@ First of all, let's discuss the two different versions of this project:
 
 ## The python version (FREE AND SOURCE CODE IS AVAILABLE)
 
-- You will get lots of effects for original datamosh modes and many other glitch effects (30+ effects)
+- You will get lots of effects including original datamosh modes and many other glitch effects (30+ effects)
 - Basic UI, but can do all the effects
 - Needs python to run
 - Have to install some extra modules and packages
