@@ -24,5 +24,8 @@ First of all, let's discuss the two different versions of this project:
 - Inbuilt video editor
 - Faster workflow options
 - other improved functions
+- Offline Documentation
+
+![product](https://github.com/user-attachments/assets/2bb1c9a5-d14d-42b3-9935-b7c302f44f35)
 
 AND EARLIER UPDATES, you can view all the improvement done in the past months: https://akascape.gumroad.com/posts
