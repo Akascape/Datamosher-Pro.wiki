@@ -1,12 +1,10 @@
 ## Thanks for reading the documentation!
 
-This program is actually very easy to use, just keep in mind that datamoshing is very experimental.
+This program is easy to use, but keep in mind that datamoshing is highly experimental. While most features have been tested, some settings may still cause occasional errors—though defaults are generally reliable.
 
-Though most of things are tested but still there are chances of errors with some settings, but it's very rare with default settings. 
+Think of it as a game—experiment freely and share your results!
 
-It's just like a game, do your experiments and share your results...
-
-**Will update these datamoshing stuff whenever I get the time, as I am a college student, I have to manage time for everything... :)**
+I'll update the datamoshing features whenever I get the time. As a college student, balancing everything is a challenge... :)
 
 ### Here are some official video tutorials for those who are still confused:
 
