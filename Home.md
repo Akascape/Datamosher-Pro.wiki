@@ -18,6 +18,7 @@ First of all, let's discuss the two different versions of this project:
 - A video player for quick reference
 - Custom save settings 
 - All basic effects + ffglitch effects (50+)
+- FF Live Mode
 - Organized modes
 - Conversion settings
 - Drag&Drop File feature
