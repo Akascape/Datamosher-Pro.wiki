@@ -11,7 +11,7 @@ First of all, let's discuss the two different versions of this project:
 - Have to install some extra modules and packages
 - Open source and free
 
-## PAID version (Only available for windows)
+## PREMIUM version (Only available for windows/mac)
 
 - Direct executable program (no need to install anything)
 - A modern UI with themes and studio look
